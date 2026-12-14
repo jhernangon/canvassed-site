@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Descarga Canvassed · Canvassed</title>
+<link rel="stylesheet" href="../site.css">
+<link rel="alternate" hreflang="en" href="../get.html">
+</head>
+<body>
+<main>
+<nav aria-label="Páginas de Canvassed"><a href="index.html">Canvassed</a><a href="privacy.html">Privacidad</a><a href="delete-account.html">Eliminar la cuenta</a><a href="credits.html">Créditos de las imágenes</a><a href="../get.html" hreflang="en" lang="en">English</a></nav>
+<p class="kicker">Canvassed · Descarga</p>
+<h1>Descarga Canvassed</h1>
+<p class="updated">Actualizado el 8 de diciembre de 2026</p>
+<p>Aprende historia del arte, un cuadro al día. Gratis y sin anuncios.</p>
+<p><a id="ios" href="https://apps.apple.com/app/id6836879021"><strong>App Store (iPhone y iPad)</strong></a></p>
+<p><a id="android" href="https://play.google.com/store/apps/details?id=app.canvassed"><strong>Google Play (Android)</strong></a></p>
+<script>
+(function(){
+  var c=(new URLSearchParams(location.search).get('c')||'site').replace(/[^a-z0-9-]/gi,'').slice(0,40)||'site';
+  var ios="https://apps.apple.com/app/id6836879021"+'?ct='+c+"";
+  var play="https://play.google.com/store/apps/details?id=app.canvassed"+'&referrer='+encodeURIComponent('utm_source=canvassed&utm_medium=link&utm_campaign='+c);
+  document.getElementById('ios').href=ios;document.getElementById('android').href=play;
+  var ua=navigator.userAgent;
+  var apple=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  if(apple){location.replace(ios)}else if(/Android/.test(ua)){location.replace(play)}
+})();
+</script>
+<footer>
+<p>Canvassed, una app de historia del arte · 8 de diciembre de 2026</p>
+<p>Contacto: <a href="mailto:canvassed.app@gmail.com">canvassed.app@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>
